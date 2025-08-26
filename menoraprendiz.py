@@ -26,4 +26,4 @@ print("Lista de Aprendizes:")
 for aprendiz in aprendizes:
     print(f"Nome: {aprendiz['nome']}, Idade: {aprendiz['idade']}, Cidade: {aprendiz['cidade']}, Número de telefone: {aprendiz['numero_de_telefone']}, Objetivo: {aprendiz['objetivo']}" )
 
-print("\nFim do programa.")
+print("\nObrigada por se cadastrar!, assim que avaliarmos te enviaremos uma mensagem.")
